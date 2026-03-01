@@ -1,6 +1,6 @@
 # React Stopwatch
 
-This repository contains a lightweight React application that implements a functional stopwatch using React hooks.  
+This repository contains a lightweight React application that implements a functional stopwatch using React hook.  
 The app demonstrates how to manage intervals with `useRef` and state updates with `useState`, providing a clean example of timer control in React.
 
 ---
